@@ -1,0 +1,8 @@
+ ---- Uradjeno -----
+
+Uacen je pocetni izgled igrice, u kome su nacrtana dva tenka- igraci, postolje po kome ce se igraci kretati i prepreka koja ce se pomerati medju njima.
+
+
+---Plan za sl sedmicu ---
+
+Ukljucivanje kretanja igraca, ubacivanje helta, pomeranje prepreke - ovog sivog zida.
