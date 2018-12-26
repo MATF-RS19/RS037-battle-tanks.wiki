@@ -1,0 +1,14 @@
+----Uradjeno ----
+
+Ubacena je slika.
+Dodata su polja koja pokazuju koliko health-a igrac ima.
+Pomeranje zida.
+Postavljeno je osvetljenje.
+Sredjene klase i sam kod.
+
+---U planu za sledeci komit ---
+
+
+Pomeranje igraca po polju.
+Pucanje i smanjivanje health-a.
+Sredjivanje osvetljenja.
