@@ -1,0 +1,12 @@
+Uradjeno:
+
+Promenjen je ceo kod, iscrtavanje i iskljucene rotacije.
+Sada se polje, i igraci crtaju u ravni xz, a ne u xy kao ranije kada sam rotirala.
+Ubacena su osvetljenja, i koriscenje misa.
+
+Plan za dalje: 
+
+Srediti sliku, posto nestaje nakon aktiviranja igre.
+Ukljuciti prekid igrice kada neko od igraca dodje do health-a 10.
+Namestiti lepo rotiranje tenka tako da puca, da rotacija nisana ide 
+samo do 90stepeni.
