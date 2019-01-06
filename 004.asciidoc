@@ -1,0 +1,10 @@
+Uradjeno do sada:
+
+
+Uradjeno je ono sto je planirano, sredjena je slika, rotacija nisana za 90 stepeni u vis. Menjanje helta pri pogotku nekog igraca i prekid igre kada neki od igraca dodje do toga da nema vise helta tj da je helt -crveno zeleni pravougaonik prekrio crni i tako pokazuje da je igrac ostao bez helta. Takodje je dodat ispit 'start game' i 'game over' pri pokretanju igrice i pri zarsetku- nestanka helta.
+Dodati su i komentari radi lakse preglednosti.
+
+Plan za dalje:
+
+Da pokusam da namestim komunikaciju sva racunara kkao bi se igrica istovremeno pokretala na oba.
+Da modifikujem brzinu 'metka'.
