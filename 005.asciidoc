@@ -1,0 +1,9 @@
+Uradjeno do sada:
+
+Uradjena je modifikacija pucanja, putanje metka i sinhronizacija sa heltom.
+Reorganizovan kod, posto sam do sada sve kucala u jednom 'main.cpp' fajlu sada sam radi bolje preglednosti i citljivosti koda sve to podelila u vise .cpp i .hpp fajlova. Takodje sam dodala i komentare za svaki deo koda.
+
+Plan za dalje:
+
+Da modifikujem kretanje 'metka' kroz zid posto se do sada zid tu kretao kao iluzija a moglo je da se pucanjem prodje kroz njega, planiram da to promenim.
+Da promenim i igrace malo, da dodam trzaj nisana pri ispaljivanju 'metka'.
