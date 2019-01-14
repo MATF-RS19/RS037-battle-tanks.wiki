@@ -1,0 +1,4 @@
+Uradjeno do sada:
+
+Sredjeno je pucanje tenkova, udaranje metka u zid. 
+Sredile sam i README fajl sa opisom projekta.
